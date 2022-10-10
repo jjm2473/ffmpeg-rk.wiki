@@ -1,1 +1,3 @@
 Welcome to the ffmpeg-rk wiki!
+
+[编解码](https://github.com/jjm2473/ffmpeg-rk/wiki/%E7%BC%96%E8%A7%A3%E7%A0%81)
