@@ -1,6 +1,6 @@
 Welcome to the ffmpeg-rk wiki!
 
-本项目是支持 Rockchip SoC 的 FFmpeg 版本，支持 MPP 硬件编解码，支持 RGA 硬件缩放。
+本项目是支持 Rockchip SoC 的 FFmpeg 版本，支持 [MPP](https://opensource.rock-chips.com/wiki_Mpp) 硬件编解码，支持 RGA 硬件缩放。
 
 尝试之前先确保自己安装的固件或内核已经开启了 MPP ，RGA 以及 DRM 支持，如果支持，系统里面一般会有 `/proc/mpp_service`，`/dev/rga`，`/dev/dri` 或 `/dev/dma_heap` 等文件。
 
