@@ -1,18 +1,18 @@
 基本用法：
-1. 将软件帧或者硬件帧转换成硬件帧，以支持mpp编码
+1. 将软件帧或者硬件帧转换成硬件帧，以支持mpp编码（Normal frame to HW frame for MPP encoding）
 ```
 ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga' -c:v h264_rkmpp -q:v 80 -f matroska -y test.mkv
 ```
-2. mpp编码前缩放
+2. mpp编码前缩放（Scaling before MPP encoding）
 ```
 ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga=w=1280:h=720' -c:v h264_rkmpp -q:v 80 -f matroska -y test.mkv
 ```
-`w=1280:h=720`参数可简化为`1280x720`
+`w=1280:h=720`参数可简化为`1280x720`（`w=1280:h=720` can be turn to `1280x720`）
 ```
 ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga=1280x720' -c:v h264_rkmpp -q:v 80 -f matroska -y test.mkv
 ```
 
-支持的参数：
+支持的参数（Parameters）：
 | 参数 | 值范围 | 默认值 | 作用 |
 | --- | --- | --- | --- |
 | w | 1-1920,iw,expr | iw | 设置目标宽度 |
