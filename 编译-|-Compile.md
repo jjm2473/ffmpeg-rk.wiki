@@ -1,6 +1,6 @@
 # CHS:
 
-正常的编译就不多说了，依赖 Rockchip 的 MPP 和 RGA ，以及 libdrm。
+正常的编译就不多说了，依赖 Rockchip 的 MPP 和 RGA ，以及 libdrm, libx264。
 * MPP: https://github.com/JeffyCN/rockchip_mirrors/tree/mpp
 * RGA: https://github.com/JeffyCN/rockchip_mirrors/tree/linux-rga
 
@@ -15,7 +15,7 @@
 ------
 # ENG:
 
-This project depends on Rockchip's MPP and RGA, and libdrm.
+This project depends on Rockchip's MPP and RGA, and libdrm, libx264.
 * MPP: https://github.com/JeffyCN/rockchip_mirrors/tree/mpp
 * RGA: https://github.com/JeffyCN/rockchip_mirrors/tree/linux-rga
 
