@@ -10,7 +10,7 @@
 * https://github.com/jjm2473/packages/tree/main/multimedia/rkrga
 
 如果打算使用 Docker 部署 Jellyfin，那也不需要自己编译，直接使用我编译好的镜像：
-https://hub.docker.com/r/jjm2473/jellyfin-mpp
+* https://hub.docker.com/r/jjm2473/jellyfin-mpp
 
 ------
 # ENG:
@@ -25,5 +25,5 @@ If you are working with OpenWRT, don't waste your time on tuning compilation par
 * https://github.com/jjm2473/packages/tree/main/multimedia/rkrga
 
 If you plan to use Docker to deploy Jellyfin, you don’t need to compile it yourself, just use the image I compiled:
-https://hub.docker.com/r/jjm2473/jellyfin-mpp
+* https://hub.docker.com/r/jjm2473/jellyfin-mpp
 
