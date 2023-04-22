@@ -3,7 +3,7 @@ Welcome to the ffmpeg-rk wiki!
 # CHS:
 本项目是支持 Rockchip SoC 的 FFmpeg 版本，支持 [MPP](https://opensource.rock-chips.com/wiki_Mpp) 硬件编解码，支持 RGA 硬件缩放。
 
-尝试之前先确保自己安装的固件或内核已经开启了 MPP ，RGA 以及 DRM 支持，如果支持，系统里面一般会有 `/proc/mpp_service`，`/dev/rga`，`/dev/dri` 或 `/dev/dma_heap` 等文件。
+尝试之前先确保自己安装的固件或内核已经开启了 MPP ，RGA 以及 DRM 支持，如果支持，系统里面一般会有 `/proc/mpp_service`，`/dev/rga`，`/dev/dri` 或 `/dev/dma_heap` 等文件。`/dev/dri` 或 `/dev/dma_heap` 必须至少存在一个，而且不能存在 `/dev/ion`，如果有就删掉。
 
 目前 RK3568 系列的 iStoreOS 固件已经支持上述特性。可以从这里下载体验 https://fw.koolcenter.com/iStoreOS/
 
@@ -24,7 +24,7 @@ PS：
 # ENG:
 This project is a version of FFmpeg that supports Rockchip SoC, supports [MPP](https://opensource.rock-chips.com/wiki_Mpp) hardware codec, and supports RGA hardware scaling.
 
-Before trying, make sure that the firmware or kernel you installed has enabled MPP, RGA and DRM support. If supported, there will generally be files such as `/proc/mpp_service`, `/dev/rga`, `/dev/dri` or `/dev/dma_heap` in the system.
+Before trying, make sure that the firmware or kernel you installed has enabled MPP, RGA and DRM support. If supported, there will generally be files such as `/proc/mpp_service`, `/dev/rga`, `/dev/dri` or `/dev/dma_heap` in the system. `/dev/dri` or `/dev/dma_heap` must exist at least one, and `/dev/ion` cannot exist, if there is, delete it
 
 Currently, the iStoreOS firmware of the RK3568 series already supports the above features. Firmware can be downloaded from here https://fw.koolcenter.com/iStoreOS/
 
