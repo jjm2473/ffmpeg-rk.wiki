@@ -24,7 +24,7 @@ PS：
 # ENG:
 This project is a version of FFmpeg that supports Rockchip SoC, supports [MPP](https://opensource.rock-chips.com/wiki_Mpp) hardware codec, and supports RGA hardware scaling.
 
-Before trying, make sure that the firmware or kernel you installed has enabled MPP, RGA and DRM support. If supported, there will generally be files such as /proc/mpp_service, /dev/rga, /dev/dri or /dev/dma_heap in the system.
+Before trying, make sure that the firmware or kernel you installed has enabled MPP, RGA and DRM support. If supported, there will generally be files such as `/proc/mpp_service`, `/dev/rga`, `/dev/dri` or `/dev/dma_heap` in the system.
 
 Currently, the iStoreOS firmware of the RK3568 series already supports the above features. Firmware can be downloaded from here https://fw.koolcenter.com/iStoreOS/
 
