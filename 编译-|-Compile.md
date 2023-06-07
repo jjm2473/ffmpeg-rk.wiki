@@ -12,6 +12,12 @@
 如果打算使用 Docker 部署 Jellyfin，那也不需要自己编译，直接使用我编译好的镜像：
 * https://hub.docker.com/r/jjm2473/jellyfin-mpp
 
+使用 Docker 虚拟 arm64 环境编译（arm64v8/debian，multiarch/qemu-user-static）：
+```shell
+./configure --prefix=/usr --pkg-config=pkg-config --enable-shared --enable-pthreads --enable-zlib --disable-doc --disable-debug --disable-lzma --disable-vaapi --disable-vdpau --disable-outdevs --enable-lto --enable-neon --enable-vfp --enable-gnutls --enable-libopus --enable-hardcoded-tables --enable-libmp3lame --enable-gpl --enable-libx264 --enable-version3 --enable-nonfree --enable-libdrm --enable-librga --enable-rkmpp --enable-libfdk-aac
+
+make -j4
+```
 ------
 # ENG:
 
