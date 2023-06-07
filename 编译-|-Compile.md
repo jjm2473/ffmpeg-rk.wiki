@@ -2,7 +2,7 @@
 
 正常的编译就不多说了，依赖 Rockchip 的 MPP 和 RGA ，以及 libdrm, libx264。
 * MPP: https://github.com/JeffyCN/mirrors/tree/mpp-dev
-* RGA: https://github.com/JeffyCN/mirrors/tree/linux-rga-im2d
+* RGA: https://github.com/jjm2473/librga
 
 如果是 OpenWRT 编译，不用浪费时间研究，直接使用这些代码:
 * https://github.com/jjm2473/packages/tree/main/multimedia/ffmpeg-mpp
@@ -17,7 +17,7 @@
 
 This project depends on Rockchip's MPP and RGA, and libdrm, libx264.
 * MPP: https://github.com/JeffyCN/mirrors/tree/mpp-dev
-* RGA: https://github.com/JeffyCN/mirrors/tree/linux-rga-im2d
+* RGA: https://github.com/jjm2473/librga
 
 If you are working with OpenWRT, don't waste your time on tuning compilation parameters, just use these Makefiles:
 * https://github.com/jjm2473/packages/tree/main/multimedia/ffmpeg-mpp
