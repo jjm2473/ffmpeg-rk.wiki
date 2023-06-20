@@ -5,9 +5,9 @@
 * RGA: https://github.com/jjm2473/librga
 
 如果是 OpenWRT 编译，不用浪费时间研究，直接使用这些代码:
-* https://github.com/jjm2473/packages/tree/main/multimedia/ffmpeg-mpp
-* https://github.com/jjm2473/packages/tree/main/multimedia/rkmpp
-* https://github.com/jjm2473/packages/tree/main/multimedia/rkrga
+* https://github.com/jjm2473/packages/tree/istoreos-22.03/multimedia/ffmpeg-mpp
+* https://github.com/jjm2473/packages/tree/istoreos-22.03/multimedia/rkmpp
+* https://github.com/jjm2473/packages/tree/istoreos-22.03/multimedia/rkrga
 
 如果打算使用 Docker 部署 Jellyfin，那也不需要自己编译，直接使用我编译好的镜像：
 * https://hub.docker.com/r/jjm2473/jellyfin-mpp
