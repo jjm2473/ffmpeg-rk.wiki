@@ -26,3 +26,8 @@ ffmpeg -i /usr/local/test.mp4 -an -vframes 1 -vf 'hwdownload,scale' -c:v png -f 
 ```
 ffmpeg -i /usr/local/test.mp4 -an -vframes 1 -vf 'scale_rga=1280x720,hwdownload,scale' -c:v png -f image2 -y test.png
 ```
+
+软件解码，硬件编码（需要指定解码器，一般用不上）：
+```
+ffmpeg -c:v h264 -i /usr/local/test.mp4 -vf 'scale_rga' -c:v h264_rkmpp -q:v 80 -f matroska -y test.mkv
+```
