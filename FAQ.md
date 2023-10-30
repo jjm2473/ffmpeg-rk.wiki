@@ -36,6 +36,6 @@
 1. 内核需要打补丁，使得MPP输出的数据在4GB以内 [1001-drivers-rockchip-drm-force-dma32.patch](https://github.com/istoreos/istoreos/raw/e0dda0c8e115bb91ee878f6f198b0357b2e79506/target/linux/rockchip/rk35xx/patches-5.10/1001-drivers-rockchip-drm-force-dma32.patch)
 2. 更新到最新的librga（1.9.1以上，如果找不到可以用[我的仓库](https://github.com/jjm2473/librga)）。
 
-PS：如果是其他项目使用librga，需要指定RGA的输出buffer在4GB以内，调用方需要修改所有`mpp_buffer_group_get_internal`的调用，加上`MPP_BUFFER_FLAGS_DMA32 `标记，例如`mpp_buffer_group_get_internal(&ctx->frame_group, MPP_BUFFER_TYPE_DRM)`需要修改成`mpp_buffer_group_get_internal(&ctx->frame_group,
+PS：如果是其他项目使用librga，除了需要更新librga外，还需要指定RGA的输出buffer在4GB以内，调用方需要修改所有`mpp_buffer_group_get_internal`的调用，加上`MPP_BUFFER_FLAGS_DMA32 `标记，例如`mpp_buffer_group_get_internal(&ctx->frame_group, MPP_BUFFER_TYPE_DRM)`需要修改成`mpp_buffer_group_get_internal(&ctx->frame_group,
 MPP_BUFFER_TYPE_DRM | MPP_BUFFER_FLAGS_DMA32)`。本项目已经加上了这个标记。
 
