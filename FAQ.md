@@ -1,9 +1,14 @@
-## RGA内核日志输出参数信息
+## 调试相关
+### RGA内核日志输出参数信息
 ```
 echo msg > /sys/kernel/debug/rkrga/debug
 ```
 详情参考[官方文档](https://github.com/jjm2473/librga/blob/main/docs/Rockchip_FAQ_RGA_CN.md#%E9%A9%B1%E5%8A%A8%E8%B0%83%E8%AF%95%E8%8A%82%E7%82%B9)
 
+### RGA客户端输出调试信息
+```
+ROCKCHIP_RGA_LOG=1 ffmpeg ...
+```
 
 ## RGA2的4GB内存限制
 在内存超过4GB的板子上，RGA2可能出现错误（RK3588平台上对于RGA3不支持的分辨率也会降级到RGA2），内核日志如下：
