@@ -1,6 +1,6 @@
 ## RGA内核日志输出参数信息
 ```
-echo msg > /sys/kerne/debug/rkrga/debug
+echo msg > /sys/kernel/debug/rkrga/debug
 ```
 详情参考[官方文档](https://github.com/jjm2473/librga/blob/main/docs/Rockchip_FAQ_RGA_CN.md#%E9%A9%B1%E5%8A%A8%E8%B0%83%E8%AF%95%E8%8A%82%E7%82%B9)
 
