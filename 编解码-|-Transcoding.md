@@ -1,6 +1,6 @@
-__注意：只要使用`h264_rkmpp`编码，前面一定要有`scale_rga`过滤器，因为`scale_rga`过滤器会自动处理非硬件帧，使其能被`h264_rkmpp`读取，所以不管是否缩放视频尺寸，`h264_rkmpp`编码前都要使用`scale_rga`。__
+__注意：只要使用`h264_rkmpp`编码，前面一定要有`scale_rga`过滤器，因为`scale_rga`过滤器会自动处理非硬件帧，使其能被`h264_rkmpp`读取，所以不管是否缩放视频尺寸，`h264_rkmpp`编码前都要使用`scale_rga`。（除非你能确保输入的文件会被MPP解码）__
 
-__Note: As long as you use `h264_rkmpp` encoding, there must be a `scale_rga` filter in front, because the `scale_rga` filter will automatically process non-hardware frames so that they can be read by `h264_rkmpp`, so regardless of whether the video size is scaled or not, `scale_rga` must be used before `h264_rkmpp` encoding.__
+__Note: As long as you use `h264_rkmpp` encoding, there must be a `scale_rga` filter in front, because the `scale_rga` filter will automatically process non-hardware frames so that they can be read by `h264_rkmpp`, so regardless of whether the video size is scaled or not, `scale_rga` must be used before `h264_rkmpp` encoding. (Unless you ensure that the input file will be decoded by MPP)__
 
 -----
 
