@@ -1,5 +1,5 @@
 基本用法：
-1. 将软件帧或者硬件帧转换成硬件帧，以支持mpp编码（Normal frame to HW frame for MPP encoding）
+1. 将软件帧或者硬件帧转换成硬件帧，以支持MPP编码（Normal frame to HW frame for MPP encoding）
 ```
 ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga' -c:v h264_rkmpp -q:v 80 -f matroska -y test.mkv
 ```
@@ -10,6 +10,10 @@ ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga=w=1280:h=720' -c:v h264_rkmpp -q:v 
 `w=1280:h=720`参数可简化为`1280x720`（`w=1280:h=720` can be turn to `1280x720`）
 ```
 ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga=1280x720' -c:v h264_rkmpp -q:v 80 -f matroska -y test.mkv
+```
+3. 将摄像头（v4l2）视频数据转换成RGB565，同时缩放到320x240，用于屏幕（Framebuffer）显示（/dev/video0 -> rgb565 -> /dev/fb0）：
+```
+ffmpeg -thread_queue_size 2 -f v4l2 -video_size 640x480 -i /dev/video0 -vf 'scale_rga=320x240:format=rgb565,hwdownload,scale' -an -c:v rawvideo -f fbdev /dev/fb0
 ```
 
 支持的参数（Parameters）：
