@@ -21,3 +21,5 @@ ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga=1280x720' -c:v h264_rkmpp -q:v 80 -
 | force_original_aspect_ratio | disable, decrease, increase | decrease | 设置保留原始宽高比; `decrease` 表示减少目标宽度或高度以保持比例，此为默认值; `increase` 表示增加目标宽度或高度以保持比例 |
 | force_divisible_by | 1-256 | 1 | 设置目标分辨率必须为此数的倍数 |
 | down_scale_only | 0,1 | 1 | 设置只允许缩小，当源视频分辨率低于目标分辨率时避免进行放大 |
+| format | nv12, yuv420p, rgb565, rgb24 ... | nv12 | 设置输出像素格式（注意，`h264_rkmpp`编码器只支持`nv12`或`yuv420p`，所以不要设置此参数） |
+
