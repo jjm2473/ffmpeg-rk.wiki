@@ -37,3 +37,8 @@ ffmpeg -i /usr/local/test.mp4 -an -vframes 1 -vf 'scale_rga=1280x720,hwdownload,
 ```
 ffmpeg -c:v h264 -i /usr/local/test.mp4 -vf 'scale_rga' -c:v h264_rkmpp -q:v 80 -f matroska -y test.mkv
 ```
+
+将摄像头（v4l2）视频数据转换成RGB565，同时缩放到320x240，用于屏幕（Framebuffer）显示（不需要MPP支持）：
+```
+ffmpeg -thread_queue_size 2 -f v4l2 -video_size 640x480 -i /dev/video0 -vf 'scale_rga=320x240:format=rgb565,hwdownload,scale' -an -c:v rawvideo -f fbdev /dev/fb0
+```
