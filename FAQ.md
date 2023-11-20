@@ -1,5 +1,5 @@
 ## 调试相关
-### RGA内核日志输出参数信息
+### RGA内核日志输出参数信息（再次执行可关闭）
 ```
 echo msg > /sys/kernel/debug/rkrga/debug
 ```
