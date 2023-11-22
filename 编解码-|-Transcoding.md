@@ -20,12 +20,12 @@ ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga=1280x720' -c:v h264_rkmpp -q:v 80 -
 
 使用硬件解码，软件编码成h264  (Software Transcode to h264)：
 ```
-ffmpeg -i /usr/local/test.mp4 -vf 'hwdownload,scale' -c:v libx264 -f matroska -y test.mkv
+ffmpeg -i /usr/local/test.mp4 -vf 'scale_rga,hwdownload,scale' -c:v libx264 -f matroska -y test.mkv
 ```
 
 使用硬件解码，软件编码成png图片 (Transcode to png)：
 ```
-ffmpeg -i /usr/local/test.mp4 -an -vframes 1 -vf 'hwdownload,scale' -c:v png -f image2 -y test.png
+ffmpeg -i /usr/local/test.mp4 -an -vframes 1 -vf 'scale_rga,hwdownload,scale' -c:v png -f image2 -y test.png
 ```
 
 使用硬件解码并缩放，软件编码成png图片 (Transcode to png, and scale down to 1280x720 using RGA)：
