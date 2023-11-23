@@ -1,6 +1,6 @@
 ## 调试相关
 
-### MPP输出日志（会打印到syslog）
+### MPP客户端输出日志（会打印到syslog）
 ```
 mpp_log_level=4 ffmpeg ... # info
 mpp_log_level=5 ffmpeg ... # debug
