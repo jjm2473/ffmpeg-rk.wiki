@@ -42,3 +42,8 @@ ffmpeg -c:v h264 -i /usr/local/test.mp4 -vf 'scale_rga' -c:v h264_rkmpp -q:v 80 
 ```
 ffmpeg -thread_queue_size 2 -f v4l2 -video_size 640x480 -i /dev/video0 -vf 'scale_rga=320x240:format=rgb565,hwdownload,scale' -an -c:v rawvideo -f fbdev /dev/fb0
 ```
+
+将摄像头（v4l2）视频MJPEG数据转换成RGB565，同时缩放到320x240，用于屏幕（Framebuffer）显示：
+```
+ffmpeg -thread_queue_size 2 -f v4l2 -input_format mjpeg -video_size 1280x960 -i /dev/video0 -vf 'scale_rga=320x240:format=rgb565,hwdownload,scale' -an -c:v rawvideo -f fbdev /dev/fb0
+```
