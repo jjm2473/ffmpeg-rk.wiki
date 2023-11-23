@@ -1,4 +1,12 @@
 ## 调试相关
+
+### MPP输出日志（会打印到syslog）
+```
+mpp_log_level=4 ffmpeg ... # info
+mpp_log_level=5 ffmpeg ... # debug
+mpp_log_level=6 ffmpeg ... # verbose
+```
+
 ### RGA内核日志输出参数信息（再次执行可关闭）
 ```
 echo msg > /sys/kernel/debug/rkrga/debug
