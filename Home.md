@@ -17,7 +17,7 @@ ffmpeg-rk：
 [RGA滤镜](https://github.com/jjm2473/ffmpeg-rk/wiki/RGA%E6%BB%A4%E9%95%9C)
 
 PS：
-如果要集成到 Jellyfin ，这里已经有我构建好的 Docker 镜像：https://hub.docker.com/repository/docker/jjm2473/jellyfin-mpp 
+如果要集成到 Jellyfin ，这里已经有我构建好的 Docker 镜像：https://hub.docker.com/r/jjm2473/jellyfin-mpp 
 
 如果使用 iStoreOS 固件，可以直接在后台的应用商店 iStore 安装 Jellyfin 体验。
 
@@ -38,6 +38,6 @@ ffmpeg-rk:
 
 [RGA filter](https://github.com/jjm2473/ffmpeg-rk/wiki/RGA%E6%BB%A4%E9%95%9C)
 
-PS: If you want to integrate into Jellyfin, there is already a Docker image I built here: https://hub.docker.com/repository/docker/jjm2473/jellyfin-mpp 
+PS: If you want to integrate into Jellyfin, there is already a Docker image I built here: https://hub.docker.com/r/jjm2473/jellyfin-mpp 
 
 If you use iStoreOS firmware, you can install Jellyfin directly on iStore.
